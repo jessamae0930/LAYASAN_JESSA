@@ -10,22 +10,19 @@
   <link rel="stylesheet" href="style.css">
 </head>
   <body>
-  <header class="info">
-    <h2>Jessa Layasan</h2>
-    <p>ITS 300-C</p>
-  </header>
+  
 
   <div class="grid-container">
         <div class="nav">
            <div class="logo-box">
         <a id="logo" href="#">PORTFOLIO</a>
-        <span id="menu">&#9776;</span>
+        <span id="menu" onclick="toggleMenu()">&#9776;</span>
       </div>
 
-            <ul>
-                <li><a href="">HOME</a></li>
-                <li><a href="">ABOUT</a></li>
-                <li><a href="">CONTACT</a></li>
+            <ul id="navLinks">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
             </ul>
 
             
@@ -48,5 +45,10 @@
     </div>
 
   </div>
+  <script>
+    function toggleMenu() {
+      document.getElementById("navLinks").classList.toggle("show");
+    }
+  </script>
 </body>
 </html>
